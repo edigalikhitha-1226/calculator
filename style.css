@@ -1,0 +1,242 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 15px;
+    box-sizing: border-box;
+    background: #1e1e2f;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+    width: 320px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 28px;
+}
+
+.theme-btn {
+    width: 45px;
+    height: 40px;
+    font-size: 20px;
+}
+
+#display {
+    width: 100%;
+    height: 55px;
+    box-sizing: border-box;
+    font-size: 25px;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 55px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #e0e0e0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* SPECIAL BUTTONS */
+
+.special {
+    background: #ffcc80;
+}
+
+.special:hover {
+    background: #ffb74d;
+}
+
+/* OPERATOR BUTTONS */
+
+.operator {
+    background: #90caf9;
+}
+
+.operator:hover {
+    background: #64b5f6;
+}
+
+/* SCIENTIFIC BUTTONS */
+
+.scientific {
+    background: #ce93d8;
+}
+
+.scientific:hover {
+    background: #ba68c8;
+}
+
+/* EQUAL BUTTON */
+
+.equal {
+    background: #4CAF50;
+    color: white;
+}
+
+.equal:hover {
+    background: #388E3C;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+/* PROJECT INFORMATION */
+
+.project-info {
+    margin-top: 25px;
+    padding: 15px;
+    background: #f4f4f4;
+    border-radius: 12px;
+}
+
+.project-info h2 {
+    font-size: 20px;
+    margin-top: 0;
+}
+
+.project-info h3 {
+    font-size: 17px;
+}
+
+.project-info p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.project-info ul {
+    padding-left: 20px;
+}
+
+.project-info li {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* HISTORY */
+
+.history {
+    margin-top: 25px;
+}
+
+.history h2 {
+    font-size: 20px;
+}
+
+#historyList {
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.history-item {
+    padding: 8px;
+    margin: 5px 0;
+    background: #eeeeee;
+    border-radius: 8px;
+}
+
+.clear-history {
+    width: 100%;
+    height: 40px;
+    margin-top: 10px;
+    background: #e74c3c;
+    color: white;
+}
+
+.clear-history:hover {
+    background: #c0392b;
+}
+
+/* DARK MODE */
+
+body.dark {
+    background: #111;
+}
+
+body.dark .calculator {
+    background: #222;
+    color: white;
+}
+
+body.dark #display {
+    background: #333;
+    color: white;
+    border-color: #555;
+}
+
+body.dark button {
+    color: white;
+}
+
+body.dark button:not(.equal):not(.clear-history) {
+    background: #444;
+}
+
+body.dark .project-info {
+    background: #333;
+}
+
+body.dark .history-item {
+    background: #333;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .calculator {
+        width: 100%;
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    button {
+        height: 52px;
+        font-size: 17px;
+    }
+
+    #display {
+        height: 55px;
+        font-size: 22px;
+    }
+}
